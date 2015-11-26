@@ -1,1 +1,1 @@
-- [Comparaison du nombre d'opérations entre 2 modélisations du cube](#nb-operations)
+- [Comparaison du nombre d'opérations entre 2 modélisations du cube](nb-operations)
