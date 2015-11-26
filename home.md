@@ -39,7 +39,7 @@ LD
 
 FR
 LR
-BD
+BR
 BL
 ```     
 
