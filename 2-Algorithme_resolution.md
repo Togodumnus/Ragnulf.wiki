@@ -31,14 +31,14 @@ Cette étape consiste à placer correctement les deux premières couronnes du cu
 
 ![ss__2016-01-10_at_08.46.30_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/ce4939477fe74b36da318e2b6d247ec2/ss__2016-01-10_at_08.46.30_.jpg)
 
-# Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
+# Troisième étape : orientation de la dernière couronne " OLL : Orientation of the Last Layer " 
 
-Cette étape consiste à placer correctement les deux premières couronnes du cube 
+Cette étape consiste à faire complètement la face supérieure 
 
 ![ss__2016-01-10_at_08.46.44_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/15db8704dec007976cb8bf8715a48d8d/ss__2016-01-10_at_08.46.44_.jpg)
 
-# Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
+# Quatrième étape : permutation de la dernière couronne " PLL :permutation of the Last Layer "
 
-Cette étape consiste à placer correctement les deux premières couronnes du cube 
+Cette étape consiste finir le cube en mettant aux bon endroits les cubes arêtes et cubes coins, qui sont sur la bonne couronne mais pas aux bons emplacements
 
 ![ss__2016-01-10_at_08.47.36_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/cf0200896f65b370a24ecced6d6436fd/ss__2016-01-10_at_08.47.36_.jpg)
