@@ -37,7 +37,7 @@ Cette étape consiste à faire complètement la face supérieure
 
 ![ss__2016-01-10_at_08.46.44_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/15db8704dec007976cb8bf8715a48d8d/ss__2016-01-10_at_08.46.44_.jpg)
 
-# Quatrième étape : permutation de la dernière couronne " PLL :permutation of the Last Layer "
+# Quatrième étape : permutation de la dernière couronne " PLL : permutation of the Last Layer "
 
 Cette étape consiste finir le cube en mettant aux bon endroits les cubes arêtes et cubes coins, qui sont sur la bonne couronne mais pas aux bons emplacements
 
