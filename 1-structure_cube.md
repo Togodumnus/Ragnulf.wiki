@@ -61,7 +61,7 @@ On a fait le choix de stocker un entier, on occupe ainsi moins de place qu'une c
 
 Une fois le cube créée, on peut le manipuler en effectuant des mouvements dessus 
 
-```
+```python
 MOUVEMENTS = [
     "U", "Ui", "U'", "U’", "U2",
     "L", "Li", "L'", "L’", "L2",
