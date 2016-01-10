@@ -71,6 +71,7 @@ MOUVEMENTS = [
     "D", "Di", "D'", "D’", "D2",
 ]
 
+```
 La lettre "i" est utilisée pour signifier le mouvement inverse (l'apostrophe " ' " est aussi parfois utilisée)
 ```
 
