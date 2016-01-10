@@ -25,3 +25,5 @@ Le but est de créer une croix sur la face blanche, et de bien placer les cubes 
 ![Cross_part_one](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0e2c1122e5da75337d091814ac527e69/Cross_part_one.jpg)
 
 ![Cross_2](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/7fcf0ac5782626958ccb39cd11fd8e50/Cross_2.jpg)
+
+
