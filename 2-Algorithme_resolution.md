@@ -9,4 +9,8 @@ Après avoir éliminé la résolution mathématique (dans un premier temps) pour
 
 # La méthode CFOP 
 
-:book: La méthode CFOP, est donc une méthode de résolution inventée par plusieurs "cubers" vers 1981. Elle est aussi connu sous le nom de "Méthode de Fridrich"  Après que Jessica Fridrish l'ai popularisé via sa publicarion sur son site itnernet en 1995, la méthode CFOP a été la méthode la plus utilisé en speedcubing depuis 2000 environ. :book: 
+:book: La méthode CFOP, est donc une méthode de résolution inventée par plusieurs "cubers" vers 1981. Elle est aussi connu sous le nom de "Méthode de Fridrich"  Après que Jessica Fridrish l'ai popularisé via sa publicarion sur son site internet en 1995, la méthode CFOP a été la méthode la plus utilisé en speedcubing depuis 2000 environ. :book: 
+
+source : https://www.speedsolving.com/wiki/index.php/CFOP
+
+
