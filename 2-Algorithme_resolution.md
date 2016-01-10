@@ -15,7 +15,7 @@ source : https://www.speedsolving.com/wiki/index.php/CFOP
 
 CFOP signifie : Cross, F2L, OLL, PLL  (Prononcez C-F-O-P ou C-fop) 
 
-Comme vous l'avez deviné, son nom vient des 4 étapes qui la composent. :squirrel:
+Comme vous l'avez deviné, son nom vient des 4 étapes qui la composent.  :squirrel:
 
 # Première étape : La croix " Cross " 
 
