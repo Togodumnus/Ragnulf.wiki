@@ -58,3 +58,5 @@ Yellow (Y) = 5
 ```
 
 On a fait le choix de stocker un entier, on occupe ainsi moins de place qu'une chaîne en Python.
+
+/play sax
