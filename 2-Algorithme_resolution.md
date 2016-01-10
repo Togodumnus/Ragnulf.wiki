@@ -22,13 +22,23 @@ Comme vous l'avez deviné, son nom vient des 4 étapes qui la composent.  :squir
 Le but est de créer une croix sur la face blanche, et de bien placer les cubes arêtes commune a la face blanche pour chaque face. Comme sur ces images 
 
 
-![Cross_part_one](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0e2c1122e5da75337d091814ac527e69/Cross_part_one.jpg)
+![ss__2016-01-10_at_08.46.12_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/9db61784d3ac60444e4f5a301130ca59/ss__2016-01-10_at_08.46.12_.jpg)
 
-![Cross_2](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/7fcf0ac5782626958ccb39cd11fd8e50/Cross_2.jpg)
+# Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
 
-#Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
-
-Cette étape place correctement les deux premières couronnes du cube 
+Cette étape consiste à placer correctement les deux premières couronnes du cube 
 
 
+![ss__2016-01-10_at_08.46.30_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/ce4939477fe74b36da318e2b6d247ec2/ss__2016-01-10_at_08.46.30_.jpg)
 
+# Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
+
+Cette étape consiste à placer correctement les deux premières couronnes du cube 
+
+![ss__2016-01-10_at_08.46.44_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/15db8704dec007976cb8bf8715a48d8d/ss__2016-01-10_at_08.46.44_.jpg)
+
+# Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
+
+Cette étape consiste à placer correctement les deux premières couronnes du cube 
+
+![ss__2016-01-10_at_08.47.36_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/cf0200896f65b370a24ecced6d6436fd/ss__2016-01-10_at_08.47.36_.jpg)
