@@ -79,4 +79,8 @@ Quand on effectue un mouvement, les petits cubes ne changent pas de place, c'est
 
 ex : si on à FU = [1,5] et LU = [4,5] et qu'on fait une rotation "Ui" alors physiquement le cube LU va prendre la place de FU, ici, le cube FU va prendre les nouvelles valeurs relatives aux nouvelles couleurs du cube qui se situe désormais a la place FU, on aura donc FU = [4,5]
 
+Une fois qu'un cube est mis en entrée ```précisez ici comment on met un cube en entrée, la fonction finale pour ça n'existe pas encore je crois ``` notre algorithme va donc au fur et à mesure des instructions réaliser des mouvements qui vont modifier l'état du cube, jusqu'à ce que ce dernier soit résolu.
+
+
+
 
