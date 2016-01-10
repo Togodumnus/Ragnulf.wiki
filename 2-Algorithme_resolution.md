@@ -26,4 +26,9 @@ Le but est de créer une croix sur la face blanche, et de bien placer les cubes 
 
 ![Cross_2](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/7fcf0ac5782626958ccb39cd11fd8e50/Cross_2.jpg)
 
+#Deuxième étape : Les deux premières couronnes " F2L : First two Layers " 
+
+Cette étape place correctement les deux premières couronnes du cube 
+
+
 
