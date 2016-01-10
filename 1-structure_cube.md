@@ -73,7 +73,7 @@ MOUVEMENTS = [
 
 ```
 La lettre "i" est utilisée pour signifier le mouvement inverse (l'apostrophe " ' " est aussi parfois utilisée)
-```
+
 
 Quand on effectue un mouvement, les petits cubes ne changent pas de place, c'est les couleurs des facettes les composant qui vont changer, à chaque mouvement, on met donc à jour le dictionnaire de tableaux numpy contenant les couleurs.
 
