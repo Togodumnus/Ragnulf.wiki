@@ -20,6 +20,7 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 - CFOP : PLL : Jimmy L @E136732X 
 - Tuto : Arnaud @E134067A 
 - Animation ASCII : Jimmy D @E134177U 
+- Wiki : Jimmy L @E136732X 
 - Coordination du groupe, tests unitaires, repérage des bugs, fonctions intermédiaires ... Guillaume @E132397K 
 
 Via une bonne gestion nous avons donc réussi à terminer notre algorithme avant les vacances avec une moyenne de 130 mouvements environ (cf  ) Nous avons abandonné l'idée de réaliser un autre algorithme, en effet le seul autre algorithme intéressant était celui via une résolution plus mathématique (Théorie des groupes) et il nous paraissait trop compliqué. Nous avons donc décidé de consacrer le reste de notre temps à l'amélioration et à l'optimisation de notre algorithme déjà existant.
