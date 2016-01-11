@@ -1,0 +1,1 @@
+A défaut d'avoir un visualiseur 3D, nous avons décidé de réaliser une animation ascii en sortie dans le terminal afin que la personne aie une vue clair du mouvement qu'il doit effectuer à chaque étape pour résoudre son rubik's cube. 
