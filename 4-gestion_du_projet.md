@@ -13,7 +13,7 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 
 - Implémentation de la structure : Guillaume @E132397K et Jimmy D @E134177U 
 - Implémentation de la 2nd structure et tests: Arnaud @E134067A 
-- Rotations : Arnaud @E134067A  et Jimmy L @E136732X 
+- Rotations : Arnaud @E134067A  Jimmy L @E136732X Tom @E134636T 
 - CFOP : Cross : Jimmy D @E134177U 
 - CFOP : F2L : Tom @E134636T 
 - CFOP : OLL : Quentin @E134323D 
@@ -24,8 +24,7 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 
 Via une bonne gestion nous avons donc réussi à terminer notre algorithme avant les vacances avec une moyenne de 130 mouvements environ (cf  ) Nous avons abandonné l'idée de réaliser un autre algorithme, en effet le seul autre algorithme intéressant était celui via une résolution plus mathématique (Théorie des groupes) et il nous paraissait trop compliqué. Nous avons donc décidé de consacrer le reste de notre temps à l'amélioration et à l'optimisation de notre algorithme déjà existant.
 
-La gestion du projet s'est donc effectuée sans souci majeur, chaque membre étant aidé par les autres. Le point le plus difficile à surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser ( @E132397K ) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci ( Sauf pour certains @E134177U :triumph: ).
-
+La gestion du projet s'est donc effectuée sans souci majeur, chaque membre étant aidé par les autres. Le point le plus difficile à surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser ( @E132397K ) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci ( Sauf pour certains @E134177U :grin:).
 
 
 
