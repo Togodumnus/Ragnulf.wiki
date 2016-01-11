@@ -19,3 +19,9 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 - CFOP : OLL : Quentin @E134323D 
 - CFOP : PLL : Jimmy L @E136732X 
 - Animation ASCII : Jimmy D @E134177U 
+- Coordination du groupe, tests unitaires, repérage des bugs, fonctions intermédiaires ... Guillaume @E132397K 
+
+Via une bonne gestion nous avons donc réussi à terminer notre algorithme avant les vacances avec une moyenne de 130 mouvements environ (cf  
+
+
+
