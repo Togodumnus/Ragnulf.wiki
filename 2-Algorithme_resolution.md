@@ -43,6 +43,6 @@ Cette étape consiste finir le cube en mettant aux bons endroits les cubes arêt
 
 ![ss__2016-01-10_at_08.47.36_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/cf0200896f65b370a24ecced6d6436fd/ss__2016-01-10_at_08.47.36_.jpg)
 
-
+crédit image : http://ten10.myweb.hinet.net/images/cfop.jpg
 
 
