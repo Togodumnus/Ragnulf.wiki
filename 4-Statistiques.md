@@ -14,10 +14,11 @@ L'objectif N°1 était de réduire au maximum le nombre de mouvements moyen néc
 ![12527911_211872115824231_1837831183_n](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0709f5c44bfd9a686e32facfd1896c58/12527911_211872115824231_1837831183_n.jpg)
 
 
-Ecarts types :
-☞ Croix : 4.51
-☞ FTL   : 9.84
-☞ OLL   : 3.71
-☞ PLL   : 10.12
-☞ Total : 15.27
+Écarts types : 
+
+Croix : 4.51
+FTL   : 9.84
+OLL   : 3.71
+PLL   : 10.12
+Algorithme entier : 15.27
 
