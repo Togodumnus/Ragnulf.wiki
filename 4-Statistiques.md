@@ -16,9 +16,9 @@ L'objectif N°1 était de réduire au maximum le nombre de mouvements moyen néc
 
 Écarts types : 
 
-Croix : 4.51
-FTL   : 9.84
-OLL   : 3.71
-PLL   : 10.12
-Algorithme entier : 15.27
+- Croix : 4.51
+- FTL   : 9.84
+- OLL   : 3.71
+- PLL   : 10.12
+- Algorithme entier : 15.27
 
