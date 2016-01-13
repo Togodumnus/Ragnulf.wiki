@@ -6,16 +6,16 @@ Le but de ce-dernier était de programmer un solveur de Rubik's cube, voilà cho
 
 Vous trouverez ici les principales informations relatives à ce projet, pour plus d'information, veuillez vous référez au readme et aux commentaires du code ! 
 
-[I - La structure du cube](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube)
+[I - La structure du cube](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube) :construction:
 
 
-[II - L'algorithme de résolution](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/2-Algorithme_resolution)
+[II - L'algorithme de résolution](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/2-Algorithme_resolution) :unlock:
 
 
-[III - L'animation ASCII](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-animation_terminal)
+[III - L'animation ASCII](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-animation_terminal) :movie_camera:
 
-[IV - Statistiques](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-Statistiques)
+[IV - Statistiques](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-Statistiques) :bar_chart:
 
-[V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projett)
+[V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projett) :speech_balloon:
 
 
