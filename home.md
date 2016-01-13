@@ -2,11 +2,11 @@
 
 :computer: Bienvenue sur la page d'accueil du wiki de notre mini projet d'algorithmique. :computer:
 
-Le but de ce-dernier était de programmer un solveur de Rubik's cube, voilà chose faite ! :smile:
+Le but de ce dernier était de programmer un solveur de Rubik's cube, voilà chose faite ! :smile:
 
-Vous trouverez ici les principales informations relatives à ce projet, pour plus d'information, veuillez vous référez au readme et aux commentaires du code ! 
+Vous trouverez ici les principales informations relatives à ce projet, pour plus d'informations, veuillez vous référez au README et aux commentaires du code ! 
 
-[I - La structure du cube](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube) :construction:
+[I - La structure du cube](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube) :construction:   
 
 
 [II - L'algorithme de résolution](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/2-Algorithme_resolution) :unlock:
