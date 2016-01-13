@@ -19,7 +19,7 @@ Comme vous l'avez deviné, son nom vient des 4 étapes qui la composent.
 
 # Première étape : La croix " Cross " 
 
-Le but est de créer une croix sur la face blanche, et de bien placer les cubes arêtes commune a la face blanche pour chaque face. Comme sur ces images 
+Le but est de créer une croix sur la face blanche, et de bien placer les cubes arêtes commune a la face blanche pour chaque face, comme précisé sur l'image
 
 
 ![ss__2016-01-10_at_08.46.12_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/9db61784d3ac60444e4f5a301130ca59/ss__2016-01-10_at_08.46.12_.jpg)
@@ -43,6 +43,6 @@ Cette étape consiste finir le cube en mettant aux bons endroits les cubes arêt
 
 ![ss__2016-01-10_at_08.47.36_](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/cf0200896f65b370a24ecced6d6436fd/ss__2016-01-10_at_08.47.36_.jpg)
 
-crédit image : http://ten10.myweb.hinet.net/images/cfop.jpg
+
 
 
