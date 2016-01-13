@@ -2,7 +2,7 @@ Nous avons fait plusieurs tests statistiques sur plusieurs variables : réussite
 
 # Réussite de la résolution  : 
 
-Pour tester notre résolution, nous avons réalisé nos tests sur X cubes différents (générés grâce a [tnoodle](https://www.worldcubeassociation.org/regulations/scrambles/) afin d'être le plus sûr que notre solveur est efficace : 
+Pour tester notre résolution, nous avons réalisé nos tests sur X cubes différents (générés aléatoirement à partir de la librairie nodejs cube.js) afin d'être le plus sûr que notre solveur soit efficace : 
 
 Résultat : X/ X cubes résolus  :smiley: 
 
