@@ -13,7 +13,8 @@ Vous trouverez ici les principales informations relatives à ce projet, pour plu
 
 [III - L'animation ASCII](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-animation_terminal)
 
+[IV - Statistiques](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-Statistiques)
 
-[IV - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-gestion_du_projet)
+[V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projett)
 
 
