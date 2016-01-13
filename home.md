@@ -16,4 +16,4 @@ Vous trouverez ici les principales informations relatives à ce projet, pour plu
 
 [IV - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-gestion_du_projet)
 
-:trollface:
+
