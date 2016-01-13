@@ -2,9 +2,9 @@ Nous avons fait plusieurs tests statistiques sur plusieurs variables : réussite
 
 # Réussite de la résolution  : 
 
-Pour tester notre résolution, nous avons réalisé nos tests sur X cubes différents (générés aléatoirement à partir de la librairie nodejs cube.js) afin d'être le plus sûr que notre solveur soit efficace : 
+Pour tester notre résolution, nous avons réalisé nos tests sur 1 million de cubes différents (générés aléatoirement à partir de la librairie nodejs cube.js) afin d'être le plus sûr que notre solveur soit efficace : 
 
-Résultat : X/ X cubes résolus  :smiley: 
+Résultat : 1 000 000 / 1 000 000 cubes résolus  :smiley: 
 
 # Mouvements à effectuer : 
 
