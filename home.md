@@ -16,6 +16,6 @@ Vous trouverez ici les principales informations relatives à ce projet, pour plu
 
 [IV - Statistiques](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-Statistiques) :bar_chart:
 
-[V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projett) :speech_balloon:
+[V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projet) :speech_balloon:
 
 
