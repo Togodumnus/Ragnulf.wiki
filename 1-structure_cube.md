@@ -1,3 +1,7 @@
+
+Structure du cube
+=================
+
 La première étape de notre réflexion a été de définir la structure du cube à implémenter.
 
 # 2 choix
