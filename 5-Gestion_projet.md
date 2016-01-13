@@ -1,15 +1,15 @@
-Durant ce mini-projet d'algorithmique qui s'est étalé sur environ 2 mois, nous avons dû travailler en équipe et se partager le travail afin d'être dans les temps. :clock1:
+Durant ce mini-projet d'algorithmique qui s'est étalé sur environ 2 mois, nous avons dû travailler en équipe et nous partager le travail afin d'être dans les temps. :clock1:
 
 Nous avons décidé d'être assez rigoureux sur le projet pour ne pas être à court de temps et pour passer des vacances de Noël sans avoir trop de travail. :christmas_tree:
 
-Nous avons donc eu plusieurs réunions physiques au différents point clés du projet : 
-- Commencement du projet : bien définir le problème, quel structure du cube implémenter ? quel algorithme utiliser ? 
+Nous avons donc eu plusieurs réunions physiques aux différents points clés du projet : 
+- Commencement du projet : bien définir le problème, quelle structure du cube implémenter ? Quel algorithme utiliser ? 
 - Milieu de la résolution : où en est rendu chacun, y-a t-il des problèmes ? 
-- Fin de la résolution : Est-ce qu'on essaye une autre résolution ? Quels fonctionnalités supplémentaires pourrait on ajouter ?
+- Fin de la résolution : Est-ce qu'on essaye une autre résolution ? Quelles fonctionnalités supplémentaires pourrait on ajouter ?
 
 En complément des réunions, nous nous sommes servis de la messagerie de Facebook afin de dialoguer simplement, outil indispensable à notre réussite qui nous a permis de poser des questions, montrer notre avancement, partager des captures d'écran etc ... (5300 messages échangés) 
 
-Une fois notre algorithme choisi, nous nous sommes répartis les tâches de la manière suivante : 
+Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la manière suivante : 
 
 - Implémentation de la structure : Guillaume @E132397K et Jimmy D @E134177U 
 - Implémentation de la 2nde structure et tests: Arnaud @E134067A 
@@ -31,7 +31,7 @@ Nous avons abandonné l'idée de réaliser un autre algorithme, en effet le seul
 
 La gestion du projet s'est ainsi effectuée sans souci majeur, chaque membre étant aidé par les autres.
 
-Le point le plus difficile à surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser (@E132397K) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci (Sauf pour certains @E134177U :grin:).
+Le point le plus difficile a surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser (@E132397K) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci (Sauf pour certains @E134177U :grin:).
 
 
 
