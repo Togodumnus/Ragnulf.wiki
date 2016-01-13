@@ -5,5 +5,14 @@ Le but de ce-dernier était de programmer un solveur de Rubik's cube, voilà cho
 
 Vous trouverez ici les principales informations relatives à ce projet, pour plus d'information, veuillez vous référez au readme et aux commentaires du code ! 
 
-https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube
+[I - La structure du cube](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/1-structure_cube)
+
+
+[II - L'algorithme de résolution](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/2-Algorithme_resolution)
+
+
+[III - L'animation ASCII](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-animation_terminal)
+
+
+[IV - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-gestion_du_projet)
 
