@@ -20,6 +20,7 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 - CFOP : PLL : Jimmy L @E136732X 
 - Tuto : Arnaud @E134067A 
 - Animation ASCII : Jimmy D @E134177U 
+- Stats : Tom @E134636T Quentin @E134323D  
 - Wiki : Jimmy L @E136732X 
 - Coordination du groupe, tests unitaires, repérage des bugs, fonctions intermédiaires ... Guillaume @E132397K 
 
