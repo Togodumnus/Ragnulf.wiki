@@ -7,7 +7,7 @@ Nous avons donc eu plusieurs réunions physiques aux différents points clés du
 - Milieu de la résolution : où en est rendu chacun, y-a t-il des problèmes ? 
 - Fin de la résolution : Est-ce qu'on essaye une autre résolution ? Quelles fonctionnalités supplémentaires pourrait on ajouter ?
 
-En complément des réunions, nous nous sommes servis de la messagerie de Facebook afin de dialoguer simplement, outil indispensable à notre réussite qui nous a permis de poser des questions, montrer notre avancement, partager des captures d'écran etc ... (5300 messages échangés) 
+En complément des réunions, nous nous sommes servis de la messagerie de Facebook afin de dialoguer simplement, outil indispensable à notre réussite qui nous a permis de poser des questions, montrer notre avancement, partager des captures d'écran etc ... (5500 messages échangés) 
 
 Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la manière suivante : 
 
