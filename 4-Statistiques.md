@@ -18,7 +18,7 @@ L'objectif N°1 était de réduire au maximum le nombre de mouvements moyen néc
 
 ![12527911_211872115824231_1837831183_n](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0709f5c44bfd9a686e32facfd1896c58/12527911_211872115824231_1837831183_n.jpg)
 
-# Temps 
+# Temps :
 
 Temps aussi testé sur 11400 cubes !  
 
@@ -27,5 +27,8 @@ Temps aussi testé sur 11400 cubes !
 - Écart-type sur 11400 cubes : 0.00025s (arrondi a 10^-5 près pour plus de clarté)
 
 On constate que la résolution est très rapide et que l'écart-type est quasi nul, ce qui implique que la résolution est quasiment constante en temps.
+
+# Mémoire : 
+
 
 
