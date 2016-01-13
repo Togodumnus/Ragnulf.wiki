@@ -23,9 +23,14 @@ Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la ma
 - Wiki : Jimmy L @E136732X 
 - Coordination du groupe, tests unitaires, repérage des bugs, fonctions intermédiaires ... Guillaume @E132397K 
 
-Via une bonne gestion nous avons donc réussi à terminer notre algorithme avant les vacances avec une moyenne de 130 mouvements environ (cf  ) Nous avons abandonné l'idée de réaliser un autre algorithme, en effet le seul autre algorithme intéressant était celui via une résolution plus mathématique (Théorie des groupes) et il nous paraissait trop compliqué. Nous avons donc décidé de consacrer le reste de notre temps à l'amélioration et à l'optimisation de notre algorithme déjà existant.
+Via une bonne gestion nous avons donc réussi à terminer notre algorithme avant les vacances avec une moyenne de 130 mouvements environ (cf [v0.2.0](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/tree/v0.2.0)).
 
-La gestion du projet s'est donc effectuée sans souci majeur, chaque membre étant aidé par les autres. Le point le plus difficile à surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser ( @E132397K ) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci ( Sauf pour certains @E134177U :grin:).
+Nous avons abandonné l'idée de réaliser un autre algorithme, en effet le seul autre algorithme intéressant était celui de Kociemba et il nous paraissait trop complexe pour le réaliser dans les temps. Nous avons donc décidé de consacrer le reste de notre temps à l'amélioration et à l'optimisation de notre algorithme déjà existant.
+
+
+La gestion du projet s'est ainsi effectuée sans souci majeur, chaque membre étant aidé par les autres.
+
+Le point le plus difficile à surement été d'apprendre à domestiquer Git; en effet seulement une personne dans notre groupe savait l'utiliser (@E132397K) et nous avons dû nous remettre à lui pour comprendre son fonctionnement. Git se révèle être un outil très utile dans un projet collaboratif comme celui-ci (Sauf pour certains @E134177U :grin:).
 
 
 
