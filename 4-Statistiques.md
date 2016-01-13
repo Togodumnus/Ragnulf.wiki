@@ -1,1 +1,1 @@
-t
+Nous avons fait plusieurs tests statistiques sur plusieurs variables : mouvements à effectuer pour résoudre le cube, temps, mémoire.
