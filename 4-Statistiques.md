@@ -33,5 +33,7 @@ On constate que la résolution est très rapide et que l'écart-type est quasi n
 
 # Mémoire : 
 
+L’exécution du module Ragnulf demande 25Mo de mémoire environ (test réalisé avec le profileur `memory_profiler`)
 
 
+![12528290_10207156309777643_240797418_o](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/9a8fddf0515e01ed89d2f1ba904adc1d/12528290_10207156309777643_240797418_o.jpg)
