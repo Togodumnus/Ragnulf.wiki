@@ -24,8 +24,8 @@ Temps aussi testé sur 11400 cubes !
 
 - Temps éxecution 11400 cubes : 29.68s (arrondi a 10^-4 près pour plus de clarté)
 - Moyenne d'éxecution de 11400 cubes : 0.0026s (arrondi a 10^-4 près pour plus de clarté)
-- Écart-type 11400 cubes : 0.00025s (arrondi a 10^-5 près pour plus de clarté)
+- Écart-type sur 11400 cubes : 0.00025s (arrondi a 10^-5 près pour plus de clarté)
 
-On constate que la résolution est très rapide et que l'écart type est quasi nul, ce qui implique que la résolution est quasiment constante en temps.
+On constate que la résolution est très rapide et que l'écart-type est quasi nul, ce qui implique que la résolution est quasiment constante en temps.
 
 
