@@ -1,6 +1,8 @@
 # L'option Tuto 
 
-# L'animation ASCII
+Nous avons décidé d'ajouter une option tuto à poqb.py afin d'avoir un tutoriel pour résoudre le cube plus facilement.
+
+# L'animation ASCII (complément du tuto)
 
 A défaut d'un un visualiseur 3D, nous avons décidé de réaliser une animation ascii en sortie dans le terminal afin que l'utilisateur aie une vue claire du mouvement qu'il doit effectuer à chaque étape pour résoudre son rubik's cube. 
 
