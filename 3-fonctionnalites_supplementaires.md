@@ -28,7 +28,7 @@ Cependant nous nous sommes dit que cette concaténation pouvait entraîner la cr
 
 Quelques tests unitaires ont été créés. Plus d'infos [ici](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/blob/master/tests/README.md).
 
-Ils nous ont notamment permis tester la fonction de résolution `algo_cfop()` sur un grand nombre de cubes aléatoires. C'est notamment deux tests sur des jeux de 10 000 et de 100 000 cubes qui nous ont permis de détecter des erreurs.
+Ils nous ont notamment permis de tester la fonction de résolution `algo_cfop()` sur un grand nombre de cubes aléatoires. C'est notamment deux tests sur des jeux de 10 000 et de 100 000 cubes qui nous ont permis de détecter des erreurs.
 
 ![Capture_d_écran_2016-01-13_à_18.21.01](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/e6a54c3276aa026821ad780f39e93715/Capture_d_écran_2016-01-13_à_18.21.01.png)
 
