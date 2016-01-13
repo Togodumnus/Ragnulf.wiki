@@ -11,8 +11,8 @@ Résultat : 1 000 000 / 1 000 000 cubes résolus  :smile:
 
 L'objectif N°1 était de réduire au maximum le nombre de mouvements moyen nécessaire pour la résolution du cube, on a donc testé sur 11400 cubes, notre première version résolvait le cube en 130 mouvements en moyenne, la version finale la résout en X mouvements en moyenne comme on peut le voir sur le graphe suivant ! 
 
-
 ![12527911_211872115824231_1837831183_n](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0709f5c44bfd9a686e32facfd1896c58/12527911_211872115824231_1837831183_n.jpg)
+
 
 Ecarts types :
 ☞ Croix : 4.51
