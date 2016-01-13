@@ -5,7 +5,7 @@ Une fois notre structure choisi nous avons dû trouver un algorithme de résolut
 - Méthode "mathématique" issue de la théorie des groupes
 - ...
 
-Après avoir éliminé la résolution mathématique (dans un premier temps) pour sa relative difficulté, nous avons décidé d'opter pour la méthode CFOP, qui nous paraissait intéressante au niveau du nombre de mouvements requis, et son déroulement qui était plus compréhensible à nos yeux. 
+Après avoir éliminé la résolution mathématique (dans un premier temps) pour sa relative difficulté, nous avons décidé d'opter pour la méthode CFOP, qui nous paraissait intéressante au niveau du nombre de mouvements requis, et de son déroulement qui était plus compréhensible à nos yeux. 
 
 # La méthode CFOP 
 
