@@ -12,7 +12,7 @@ Vous trouverez ici les principales informations relatives à ce projet, pour plu
 [II - L'algorithme de résolution](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/2-Algorithme_resolution) :unlock:
 
 
-[III - Fonctionnalités supplémentaires](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-fonctionnalites_supplementaires)
+[III - Fonctionnalités supplémentaires](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/3-fonctionnalites_supplementaires) :movie_camera:
 
 [IV - Statistiques](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/4-Statistiques) :bar_chart:
 
