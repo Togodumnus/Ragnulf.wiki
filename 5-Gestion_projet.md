@@ -4,15 +4,15 @@ Nous avons décidé d'être assez rigoureux sur le projet pour ne pas être à c
 
 Nous avons donc eu plusieurs réunions physiques au différents point clés du projet : 
 - Commencement du projet : bien définir le problème, quel structure du cube implémenter ? quel algorithme utiliser ? 
-- Milieu de la résolution : où en est rendu chacun, y-a il des problèmes ? 
+- Milieu de la résolution : où en est rendu chacun, y-a t-il des problèmes ? 
 - Fin de la résolution : Est-ce qu'on essaye une autre résolution ? Quels fonctionnalités supplémentaires pourrait on ajouter ?
 
-En complément des réunions, nous nous sommes servis de la messagerie de Facebook afin de dialoguer simplement, outil indispensable à notre réussite qui nous a permis de poser des questions, montrer notre avancement, partager des captures d'écran etc ... (3700 messages échangés) 
+En complément des réunions, nous nous sommes servis de la messagerie de Facebook afin de dialoguer simplement, outil indispensable à notre réussite qui nous a permis de poser des questions, montrer notre avancement, partager des captures d'écran etc ... (5300 messages échangés) 
 
-Une fois notre algorithme choisi, nous nous sommes réparti les tâches de la manière suivante : 
+Une fois notre algorithme choisi, nous nous sommes répartis les tâches de la manière suivante : 
 
 - Implémentation de la structure : Guillaume @E132397K et Jimmy D @E134177U 
-- Implémentation de la 2nd structure et tests: Arnaud @E134067A 
+- Implémentation de la 2nde structure et tests: Arnaud @E134067A 
 - Rotations : Arnaud @E134067A  Jimmy L @E136732X Tom @E134636T 
 - CFOP : Cross : Jimmy D @E134177U 
 - CFOP : F2L : Tom @E134636T 
