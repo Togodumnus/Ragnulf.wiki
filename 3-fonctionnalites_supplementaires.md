@@ -1,7 +1,7 @@
 # L'option Tuto 
 
 Nous avons décidé d'ajouter une option tuto à poqb.py afin d'avoir un tutoriel pour résoudre le cube plus facilement. En plus de la suite de mouvements à effectuer pour résoudre le cube,
-on afficher l'état du cube à chaque mouvement.
+on affiche l'état du cube à chaque mouvement.
 
 ![Capture_d_écran_2016-01-13_à_21.27.38](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/02eeb77c2c34ebb70b55e2c13b73ee1c/Capture_d_écran_2016-01-13_à_21.27.38.png)
 
