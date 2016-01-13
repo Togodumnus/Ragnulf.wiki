@@ -12,7 +12,7 @@ Nous pensions que choisir la seconde option serait plus intéressant étant donn
 Or nous n'avions pas prévu que pour certains mouvements (les mouvements verticaux) on devait aussi permuter des facettes au sein d'un petit cube.
 Suite à ce constat nous avons décider de calculer le nombre d'opérations en moyenne afin de savoir si on devait changer notre structure (cf. [Nombre d'operations](nb-operations)).
 
-Après calcul on a `20` opérations d'affectations par mouvement avec une solution stockant les facettes contre `17.4` opérations en moyenne pour une solution stockant les petits cubes.
+Après calcul on a `20` opérations d'affectations par mouvement avec une solution stockant les facettes contre `17.4` opérations en moyenne pour une solution stockant les petits cubes. On a donc poursuivi avec la solution des petits cubes.
 
 # Notre structure de données
 
