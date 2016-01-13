@@ -15,8 +15,8 @@ L'objectif N°1 était de réduire au maximum le nombre moyen de mouvements néc
 
 - Nombre de mouvements minimum : 0 (Un cube déjà bien placé) 
 - Nombre de mouvements maximum : 120
-- Moyenne : 78.89333333333333
-- Écart-type : 24.723847237479497
+- Moyenne : 78.89 (arrondi à 10^-2 près)
+- Écart-type : 24.72 (arrondi à 10^-2 près)
 
 ![12527911_211872115824231_1837831183_n](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0709f5c44bfd9a686e32facfd1896c58/12527911_211872115824231_1837831183_n.jpg)
 
@@ -25,7 +25,7 @@ L'objectif N°1 était de réduire au maximum le nombre moyen de mouvements néc
 
 Temps aussi testé sur 11400 cubes !  
 
-- Temps exécution 11400 cubes : 29.68s (arrondi a 10^-4 près pour plus de clarté)
+- Temps exécution 11400 cubes : 29.68s (arrondi a 10^-2 près pour plus de clarté)
 - Moyenne d’exécution de 11400 cubes : 0.0026s (arrondi a 10^-4 près pour plus de clarté)
 - Écart-type sur 11400 cubes : 0.00025s (arrondi a 10^-5 près pour plus de clarté)
 
