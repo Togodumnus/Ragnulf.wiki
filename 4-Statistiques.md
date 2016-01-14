@@ -15,8 +15,8 @@ L'objectif N°1 était de réduire au maximum le nombre moyen de mouvements néc
 
 - Nombre de mouvements minimum : 0 (Un cube déjà bien placé) 
 - Nombre de mouvements maximum : 120
-- Moyenne : 78.89 (arrondi à 10^-2 près)
-- Écart-type : 24.72 (arrondi à 10^-2 près)
+- Moyenne : 78.89 mouvements (arrondi à 10^-2 près)
+- Écart-type : 24.72 mouvements (arrondi à 10^-2 près)
 
 ![12527911_211872115824231_1837831183_n](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/0709f5c44bfd9a686e32facfd1896c58/12527911_211872115824231_1837831183_n.jpg)
 
