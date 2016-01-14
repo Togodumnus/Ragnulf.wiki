@@ -33,7 +33,7 @@ On constate que la résolution est très rapide et que l'écart-type est quasi n
 
 # Mémoire : 
 
-L’exécution du module Python Ragnulf dans en entier demande 25Mo de mémoire environ. Notre fonction de résolution `algo_cfop()` demande en particulier environ 270Ko. (test réalisé avec le profileur [`memory_profiler`](https://pypi.python.org/pypi/memory_profiler))
+L’exécution du module Python Ragnulf en entier demande 25Mo de mémoire environ. Notre fonction de résolution `algo_cfop()` demande en particulier 270Ko. (test réalisé avec le profileur [`memory_profiler`](https://pypi.python.org/pypi/memory_profiler))
 
 
 ![12528290_10207156309777643_240797418_o](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/uploads/9a8fddf0515e01ed89d2f1ba904adc1d/12528290_10207156309777643_240797418_o.jpg)
