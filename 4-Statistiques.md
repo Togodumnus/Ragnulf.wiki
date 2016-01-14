@@ -11,7 +11,7 @@ Résultat : 1 000 000 / 1 000 000 cubes résolus  :smile:
 # Mouvements à effectuer : 
 
 
-L'objectif N°1 était de réduire au maximum le nombre moyen de mouvements nécessaires pour la résolution du cube, nous avons donc testé sur 11400 cubes, notre première version résolvait le cube en 130 mouvements en moyenne, la version finale le résout en 79 mouvements en moyenne ! 
+L'objectif N°1 était de réduire au maximum le nombre moyen de mouvements nécessaires pour la résolution du cube, nous avons donc fait des statistiques sur un jeu de 11400 cubes. Notre première version résolvait le cube en 130 mouvements en moyenne, la version finale le résout en 79 mouvements en moyenne ! 
 
 - Nombre de mouvements minimum : 0 (Un cube déjà bien placé) 
 - Nombre de mouvements maximum : 120
