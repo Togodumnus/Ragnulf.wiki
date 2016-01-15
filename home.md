@@ -18,4 +18,7 @@ Vous trouverez ici les principales informations relatives à ce projet, pour plu
 
 [V - Gestion du projet](https://gitlab.univ-nantes.fr/E132397K/Ragnulf/wikis/5-Gestion_projet) :speech_balloon:
 
+---
+
+:arrow_right: Les [slides de la présentation](https://docs.google.com/presentation/d/1Ga-Y35BCQZcPUBGTzWgzVGXyUkiEgfj9rZBQFP03mDI/pub?start=false&loop=false&delayms=3000).
 
